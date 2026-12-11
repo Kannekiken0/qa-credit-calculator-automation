@@ -1,0 +1,10 @@
+{
+  "project": "Автоматизация тестирования кредитного калькулятора",
+  "annual_rate_percent": 12,
+  "currency": "условные денежные единицы",
+  "amount_min": 1000000,
+  "amount_max": 100000000,
+  "additional_fee_threshold": 50000000,
+  "additional_fee_rate_percent": 1.5,
+  "fee_rule": "Комиссия начисляется только при сумме строго больше порога"
+}
